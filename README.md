@@ -1,1 +1,1 @@
-# terraform-azurerm-function-app
+# terraform-azurerm-windows-function-app
